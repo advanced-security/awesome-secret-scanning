@@ -68,6 +68,8 @@
 - [advanced-security/probot-security-alerts](https://github.com/advanced-security/probot-security-alerts) - Sample GitHub App which monitors and enforces rules for code scanning, Dependabot, and secret scanning alerts
 
 ## Tools
+
+- [repo-audit](https://github.com/atlasautomaton/repo-audit) - Read-only git audit CLI (secrets in code and history, license, hygiene) with SARIF output and a 100% client-side [web detector](https://atlasautomaton.github.io/repo-audit/scan.html).
 - [nicolaswill/ghes-secret-scanning-automation-tools](https://github.com/nicolaswill/ghes-secret-scanning-automation-tools) - enable automatic resolution and reopening of Secret Scanning alerts on GitHub Enterprise Server
 - [cisco-open/gitguardian-to-ghas-importer](https://github.com/cisco-open/gitguardian-to-ghas-importer) - A Python tool that automatically closes GitHub Advanced Security (GHAS) secret scanning alerts by matching them with previously triaged false positives from GitGuardian exports.
 
