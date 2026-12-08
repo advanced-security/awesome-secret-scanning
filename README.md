@@ -7,14 +7,14 @@
 - [GitHub Docs](https://docs.github.com/en/enterprise-cloud@latest/code-security/reference/secret-security/supported-secret-scanning-patterns) - Supported secret scanning patterns
 - [advanced-security/advanced-security-material](https://github.com/advanced-security/advanced-security-material/blob/main/GHAS-on-GHES-feature-matrix.md#secret-scanning) - GitHub Enterprise Server Version/Feature Matrix
 
-<details><summary>📊 Pattern Counts — GitHub: 532 partner types, 465 with push protection | ADO: 456 partner types (Updated: 2026-11-10)</summary>
+<details><summary>📊 Pattern Counts — GitHub: 533 partner types, 465 with push protection | ADO: 456 partner types (Updated: 2026-12-08)</summary>
 
 # GitHub
 
-| [Secret Protection Inventory](https://docs.github.com/en/enterprise-cloud@latest/code-security/reference/secret-security/supported-secret-scanning-patterns) |2026-11-10 03:38:05Z |
+| [Secret Protection Inventory](https://docs.github.com/en/enterprise-cloud@latest/code-security/reference/secret-security/supported-secret-scanning-patterns) |2026-12-08 03:38:55Z |
 | --- | --- |
-| Number of Partner Secret Types | 532 (62 with variants) |
-| Number of Unique Partner Providers | 207 |
+| Number of Partner Secret Types | 533 (62 with variants) |
+| Number of Unique Partner Providers | 208 |
 | Number of Secret Types with Push Protection | 465 |
 | Number of Secret Types with Validity Check | 165 |
 | Number of Secret Types with Base64 Support | 21 |
@@ -40,7 +40,7 @@
 </details>
 
 # Azure DevOps
-| Secret Scanning Inventory |2026-11-10 03:38:05Z |
+| Secret Scanning Inventory |2026-12-08 03:38:55Z |
 | --- | --- |
 | Number of Partner Secret Types | [456](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-secret-scan-patterns?view=azure-devops#partner-provider-patterns) |
 | Number of Secret Types with Push Protection | 242 |
