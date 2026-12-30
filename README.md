@@ -70,6 +70,7 @@
 ## Tools
 - [nicolaswill/ghes-secret-scanning-automation-tools](https://github.com/nicolaswill/ghes-secret-scanning-automation-tools) - enable automatic resolution and reopening of Secret Scanning alerts on GitHub Enterprise Server
 - [cisco-open/gitguardian-to-ghas-importer](https://github.com/cisco-open/gitguardian-to-ghas-importer) - A Python tool that automatically closes GitHub Advanced Security (GHAS) secret scanning alerts by matching them with previously triaged false positives from GitGuardian exports.
+- [Liebreich-Software/zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed, zero-egress Python CLI and GitHub Action that scans pull requests for leaked secrets (API keys, private keys, JWTs) and emits SARIF 2.1.0 alerts for GitHub Code Scanning plus SHA-256/Ed25519 audit receipts.
 
 ## Secret Remediation
 - [advanced-security/GSSAR](https://github.com/advanced-security/GSSAR) - GitHub Secret Scanning Auto Remediator (GSSAR)
